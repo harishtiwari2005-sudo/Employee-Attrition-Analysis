@@ -1,0 +1,210 @@
+EmployeeID,Department,JobRole,TenureYears,MonthlyIncome,SalaryBand,Overtime,Promotions,JobSatisfaction,RiskFactors,Attrition
+EMP-0002,Operations,Service Delivery,0.3,37700,Low,No,0,3,3,No
+EMP-0006,HR,HR Executive,0.3,46900,Low,Yes,1,3,3,Yes
+EMP-0010,Operations,Service Delivery,1.6,46100,Low,No,0,1,4,Yes
+EMP-0012,Finance,FP&A Analyst,0.4,62400,Medium,Yes,0,3,3,Yes
+EMP-0015,Sales,Business Development,1,56100,Medium,Yes,1,1,3,Yes
+EMP-0029,Sales,Account Manager,1.9,58300,Medium,No,0,2,3,Yes
+EMP-0031,Sales,Account Manager,1,44900,Low,No,0,1,4,No
+EMP-0038,Sales,Business Development,0.3,43000,Low,Yes,0,1,5,Yes
+EMP-0039,HR,HR Analyst,0.6,45700,Low,No,0,1,4,No
+EMP-0041,Finance,Payroll Specialist,6.4,114500,High,Yes,0,2,3,Yes
+EMP-0046,Finance,Accountant,0.1,52600,Low,No,0,1,4,No
+EMP-0048,Data Analytics,BI Developer,0.6,57600,Medium,No,0,2,3,Yes
+EMP-0050,Data Analytics,BI Developer,0.1,62400,Medium,Yes,0,3,3,No
+EMP-0067,Sales,Account Manager,1.4,45800,Low,Yes,0,4,4,Yes
+EMP-0068,Sales,Business Development,1.3,48300,Low,Yes,0,1,5,Yes
+EMP-0069,Data Analytics,Data Analyst,0,47800,Low,Yes,0,3,4,No
+EMP-0071,Sales,Sales Executive,0,40700,Low,No,0,3,3,Yes
+EMP-0076,Sales,Sales Analyst,0.7,63000,Medium,No,0,1,3,Yes
+EMP-0077,IT,Systems Analyst,9.5,151500,High,Yes,0,1,3,Yes
+EMP-0091,HR,HR Analyst,0.5,44300,Low,No,0,3,3,Yes
+EMP-0092,Finance,FP&A Analyst,1.2,72800,Medium,Yes,1,2,3,Yes
+EMP-0107,IT,Software Engineer,0.2,69800,Medium,No,0,2,3,No
+EMP-0122,HR,Recruiter,2.2,46800,Low,No,0,2,3,Yes
+EMP-0130,Operations,Operations Analyst,2.9,54400,Low,No,0,1,3,No
+EMP-0140,Operations,Process Coordinator,8.2,84200,Medium,Yes,0,2,3,Yes
+EMP-0142,Data Analytics,Data Analyst,1.4,64800,Medium,No,0,1,3,Yes
+EMP-0162,HR,Recruiter,1.2,60100,Medium,No,0,2,3,Yes
+EMP-0168,Finance,Financial Analyst,7,95300,High,Yes,0,1,3,No
+EMP-0171,Data Analytics,Junior Data Analyst,2.2,85100,Medium,Yes,0,1,3,Yes
+EMP-0178,HR,Recruiter,1.3,46600,Low,Yes,0,3,4,Yes
+EMP-0180,IT,QA Engineer,0.9,80100,Medium,Yes,1,1,3,Yes
+EMP-0188,Finance,Accountant,4,92700,Medium,Yes,0,1,3,Yes
+EMP-0189,Sales,Sales Analyst,1.6,65200,Medium,Yes,1,2,3,No
+EMP-0194,Data Analytics,Junior Data Analyst,1.8,82400,Medium,Yes,0,4,3,No
+EMP-0202,Operations,Service Delivery,2.3,46600,Low,Yes,0,3,3,Yes
+EMP-0210,Sales,Sales Executive,0.4,52100,Low,No,0,2,4,No
+EMP-0216,IT,Systems Analyst,5.9,135500,High,Yes,0,2,3,Yes
+EMP-0218,HR,Recruiter,0.3,54300,Low,No,0,3,3,No
+EMP-0224,Finance,FP&A Analyst,0.8,74600,Medium,Yes,0,1,4,Yes
+EMP-0228,Operations,Operations Analyst,1.2,48100,Low,No,0,3,3,No
+EMP-0236,Sales,Sales Executive,1.5,53700,Low,No,0,1,4,Yes
+EMP-0237,Sales,Business Development,0.4,51000,Low,No,0,2,4,Yes
+EMP-0239,HR,HR Executive,0.3,51300,Low,Yes,0,4,4,Yes
+EMP-0241,Sales,Sales Executive,0.9,59100,Medium,Yes,0,1,4,Yes
+EMP-0248,Operations,Logistics Specialist,0.1,52500,Low,Yes,0,3,4,No
+EMP-0249,Sales,Sales Executive,0.8,46400,Low,Yes,0,4,4,Yes
+EMP-0251,Finance,FP&A Analyst,5.1,112100,High,Yes,0,1,3,No
+EMP-0252,Operations,Service Delivery,0.4,39900,Low,No,0,1,4,No
+EMP-0254,IT,Systems Analyst,0.6,86700,Medium,Yes,0,4,3,No
+EMP-0255,HR,Recruiter,1.4,49000,Low,No,0,4,3,No
+EMP-0262,HR,Training Coordinator,2.1,48800,Low,Yes,0,2,4,Yes
+EMP-0278,Finance,Payroll Specialist,1.3,63100,Medium,Yes,1,1,3,No
+EMP-0285,HR,Recruiter,0,49800,Low,Yes,0,1,5,Yes
+EMP-0309,Data Analytics,Data Engineer,0.4,50000,Low,Yes,0,1,5,No
+EMP-0333,HR,Training Coordinator,0,46600,Low,Yes,0,1,5,Yes
+EMP-0338,Operations,Logistics Specialist,3.1,46700,Low,No,0,1,3,Yes
+EMP-0351,Operations,Service Delivery,6.3,57800,Medium,Yes,0,1,3,No
+EMP-0357,Finance,FP&A Analyst,0.7,72100,Medium,Yes,0,3,3,No
+EMP-0364,HR,Training Coordinator,1,44400,Low,Yes,0,2,5,Yes
+EMP-0371,HR,Training Coordinator,1.9,47800,Low,No,0,1,4,Yes
+EMP-0372,Data Analytics,Data Engineer,0.7,58500,Medium,Yes,0,3,3,No
+EMP-0373,Data Analytics,Data Engineer,0.1,65900,Medium,No,0,1,3,No
+EMP-0389,Data Analytics,Junior Data Analyst,0.5,70000,Medium,No,0,1,3,Yes
+EMP-0393,IT,Software Engineer,1.9,72200,Medium,No,0,2,3,No
+EMP-0397,HR,HR Executive,0.7,48000,Low,No,0,3,3,Yes
+EMP-0399,Operations,Operations Analyst,0.5,52400,Low,Yes,1,3,3,No
+EMP-0406,Operations,Service Delivery,1.7,50000,Low,No,0,1,4,No
+EMP-0414,HR,Recruiter,0.7,50000,Low,Yes,0,3,4,Yes
+EMP-0421,IT,Systems Analyst,1.6,78300,Medium,No,0,2,3,Yes
+EMP-0424,Sales,Account Manager,5.9,63200,Medium,Yes,0,2,3,No
+EMP-0426,Sales,Sales Executive,6.3,88800,Medium,Yes,0,1,3,Yes
+EMP-0436,HR,Recruiter,6,66900,Medium,Yes,0,2,3,No
+EMP-0437,Finance,FP&A Analyst,1.5,76400,Medium,Yes,1,2,3,Yes
+EMP-0451,IT,Support Engineer,1.2,89300,Medium,Yes,0,4,3,Yes
+EMP-0456,Sales,Business Development,1,53100,Low,No,1,1,3,No
+EMP-0464,IT,QA Engineer,2.8,75800,Medium,Yes,0,1,3,No
+EMP-0465,Finance,FP&A Analyst,0,77400,Medium,No,0,1,3,No
+EMP-0467,Operations,Process Coordinator,1.2,61700,Medium,Yes,1,2,3,No
+EMP-0468,Finance,Accountant,0.9,63300,Medium,No,0,2,3,No
+EMP-0471,Operations,Process Coordinator,0.8,48300,Low,Yes,1,4,3,No
+EMP-0473,Data Analytics,Data Analyst,2.9,87300,Medium,Yes,0,2,3,Yes
+EMP-0476,Sales,Business Development,1.3,49900,Low,No,0,3,3,No
+EMP-0478,Operations,Service Delivery,1.2,53700,Low,No,0,1,4,No
+EMP-0480,Operations,Service Delivery,1.6,42000,Low,No,0,3,3,Yes
+EMP-0481,Operations,Service Delivery,1.5,50200,Low,Yes,1,1,4,Yes
+EMP-0484,Finance,Accountant,0.1,52800,Low,No,0,4,3,No
+EMP-0485,Sales,Sales Executive,0.6,55700,Medium,No,0,1,3,No
+EMP-0498,IT,Software Engineer,0.6,71300,Medium,Yes,0,1,4,No
+EMP-0499,HR,Recruiter,0.4,50000,Low,No,0,4,3,Yes
+EMP-0500,Sales,Account Manager,0.4,47900,Low,Yes,1,3,3,Yes
+EMP-0509,Operations,Logistics Specialist,0.8,41800,Low,No,0,1,4,No
+EMP-0510,Operations,Process Coordinator,3.2,50400,Low,Yes,0,1,4,No
+EMP-0511,Operations,Logistics Specialist,0.5,41900,Low,Yes,0,3,4,Yes
+EMP-0524,HR,Training Coordinator,0.2,53500,Low,No,0,3,3,Yes
+EMP-0546,HR,Recruiter,0.2,50300,Low,Yes,0,1,5,Yes
+EMP-0549,Finance,Payroll Specialist,0,63000,Medium,Yes,0,3,3,No
+EMP-0553,HR,HR Executive,0.1,42200,Low,No,0,1,4,No
+EMP-0554,Operations,Process Coordinator,0.3,54500,Low,No,0,1,4,No
+EMP-0555,IT,Support Engineer,1.7,108400,High,Yes,1,1,3,Yes
+EMP-0576,Finance,Accountant,3.7,104000,High,Yes,0,2,3,Yes
+EMP-0577,Operations,Process Coordinator,2.8,47100,Low,Yes,0,1,4,No
+EMP-0579,Data Analytics,Data Engineer,1.2,65000,Medium,Yes,0,1,4,Yes
+EMP-0586,HR,Recruiter,3.3,63900,Medium,Yes,0,2,3,No
+EMP-0599,Finance,Payroll Specialist,0.9,68700,Medium,No,0,1,3,Yes
+EMP-0602,Data Analytics,Data Analyst,0.6,63700,Medium,No,0,2,3,No
+EMP-0616,IT,Systems Analyst,1.3,81300,Medium,Yes,0,4,3,No
+EMP-0619,Data Analytics,Data Analyst,0,53300,Low,Yes,0,3,4,No
+EMP-0622,HR,Recruiter,1.8,68500,Medium,Yes,1,1,3,Yes
+EMP-0633,Operations,Logistics Specialist,6.6,76700,Medium,Yes,0,2,3,Yes
+EMP-0637,Sales,Sales Executive,0.7,55000,Medium,No,0,1,3,No
+EMP-0638,Sales,Sales Analyst,1.6,61700,Medium,Yes,0,1,4,No
+EMP-0643,Operations,Service Delivery,1.2,45800,Low,Yes,1,1,4,No
+EMP-0644,IT,Support Engineer,1.1,96900,High,Yes,0,2,4,No
+EMP-0647,HR,HR Analyst,0.8,60200,Medium,Yes,0,4,3,Yes
+EMP-0648,Data Analytics,BI Developer,1.6,80600,Medium,Yes,0,2,4,Yes
+EMP-0651,Sales,Sales Analyst,0.9,65200,Medium,No,0,1,3,No
+EMP-0660,Operations,Service Delivery,0.8,41700,Low,No,0,4,3,Yes
+EMP-0662,Operations,Process Coordinator,0.4,46100,Low,No,0,4,3,No
+EMP-0664,Operations,Operations Analyst,8.7,65200,Medium,Yes,0,1,3,No
+EMP-0674,Operations,Service Delivery,1.5,52200,Low,Yes,1,4,3,Yes
+EMP-0675,Operations,Service Delivery,0.3,50900,Low,Yes,0,1,5,No
+EMP-0678,Sales,Sales Analyst,0.7,51300,Low,No,0,4,3,No
+EMP-0686,Sales,Account Manager,7.5,76600,Medium,Yes,0,2,3,Yes
+EMP-0687,Data Analytics,Data Engineer,0.6,61000,Medium,No,0,2,3,No
+EMP-0689,Finance,FP&A Analyst,4.4,94500,Medium,Yes,0,1,3,Yes
+EMP-0691,HR,HR Executive,0.6,52900,Low,No,0,4,3,Yes
+EMP-0701,Data Analytics,Data Engineer,0.5,50900,Low,No,0,4,3,No
+EMP-0703,HR,HR Executive,0,51800,Low,Yes,0,3,4,No
+EMP-0710,HR,HR Analyst,0.8,45300,Low,No,0,1,4,No
+EMP-0728,Sales,Business Development,1.9,51600,Low,No,0,3,3,Yes
+EMP-0731,Operations,Logistics Specialist,1.1,49200,Low,No,0,1,4,Yes
+EMP-0732,HR,HR Executive,6.5,68900,Medium,Yes,0,1,3,Yes
+EMP-0734,HR,HR Executive,0.3,42100,Low,Yes,0,2,5,No
+EMP-0736,Sales,Account Manager,0.4,45900,Low,No,1,1,3,Yes
+EMP-0739,IT,QA Engineer,0,65900,Medium,Yes,0,2,4,Yes
+EMP-0742,Finance,FP&A Analyst,2.1,75800,Medium,Yes,0,1,3,Yes
+EMP-0747,HR,HR Analyst,0.4,40300,Low,Yes,0,2,5,No
+EMP-0752,Data Analytics,Data Analyst,0.7,50600,Low,No,0,2,4,Yes
+EMP-0753,Sales,Business Development,4.2,81200,Medium,Yes,0,1,3,No
+EMP-0766,Sales,Business Development,1.2,58500,Medium,No,0,1,3,No
+EMP-0771,HR,Training Coordinator,0.6,55900,Medium,No,0,2,3,No
+EMP-0773,Data Analytics,Junior Data Analyst,0,59400,Medium,No,0,2,3,Yes
+EMP-0779,Sales,Business Development,1.1,65000,Medium,No,0,1,3,Yes
+EMP-0789,Sales,Account Manager,5,81000,Medium,Yes,0,1,3,No
+EMP-0793,IT,QA Engineer,0.7,65600,Medium,Yes,0,3,3,Yes
+EMP-0794,Finance,Financial Analyst,1.4,58600,Medium,No,0,1,3,No
+EMP-0797,Operations,Operations Analyst,1.7,44200,Low,No,0,2,4,No
+EMP-0800,IT,Systems Analyst,6.9,133200,High,Yes,0,1,3,No
+EMP-0801,IT,Systems Analyst,1,88700,Medium,No,0,2,3,No
+EMP-0802,Operations,Logistics Specialist,1.4,56900,Medium,No,0,2,3,No
+EMP-0808,Sales,Sales Analyst,0.8,49000,Low,Yes,0,1,5,Yes
+EMP-0813,Data Analytics,Data Analyst,0.8,79300,Medium,Yes,1,1,3,No
+EMP-0840,Operations,Operations Analyst,0.5,43400,Low,No,0,1,4,No
+EMP-0849,Operations,Operations Analyst,1.7,50700,Low,No,0,3,3,No
+EMP-0850,Data Analytics,Data Analyst,1.7,66400,Medium,Yes,0,2,4,Yes
+EMP-0851,Operations,Service Delivery,0.9,52900,Low,No,0,1,4,No
+EMP-0868,Sales,Account Manager,0.9,63100,Medium,No,0,2,3,No
+EMP-0869,Data Analytics,Data Analyst,5.9,82700,Medium,Yes,0,1,3,Yes
+EMP-0878,Sales,Sales Analyst,0.1,50400,Low,No,0,4,3,Yes
+EMP-0886,Finance,FP&A Analyst,1.8,88300,Medium,Yes,1,1,3,Yes
+EMP-0887,HR,HR Analyst,0.7,46500,Low,Yes,0,4,4,Yes
+EMP-0893,Data Analytics,Junior Data Analyst,3.4,69200,Medium,Yes,0,2,3,Yes
+EMP-0898,Finance,Financial Analyst,5.4,93200,Medium,Yes,0,1,3,Yes
+EMP-0902,Operations,Service Delivery,0.4,40900,Low,No,0,2,4,Yes
+EMP-0910,Operations,Process Coordinator,0.4,45000,Low,No,0,4,3,Yes
+EMP-0915,Finance,Payroll Specialist,0.9,65500,Medium,Yes,0,1,4,Yes
+EMP-0926,Operations,Operations Analyst,1,49400,Low,No,0,1,4,Yes
+EMP-0941,Data Analytics,Data Engineer,4.6,87400,Medium,Yes,0,2,3,Yes
+EMP-0953,Finance,Accountant,0.9,70300,Medium,No,0,1,3,Yes
+EMP-0955,Finance,Financial Analyst,1,73400,Medium,Yes,0,2,4,Yes
+EMP-0971,Sales,Sales Analyst,0.9,47900,Low,Yes,0,1,5,Yes
+EMP-0973,Sales,Sales Executive,0.5,44700,Low,No,0,4,3,No
+EMP-0977,HR,Recruiter,1.1,50000,Low,No,0,2,4,Yes
+EMP-0981,HR,HR Analyst,2.6,47300,Low,No,0,2,3,No
+EMP-0984,IT,Software Engineer,0.2,74400,Medium,Yes,0,4,3,Yes
+EMP-0990,Data Analytics,Junior Data Analyst,7.5,96000,High,Yes,0,2,3,Yes
+EMP-0997,IT,Support Engineer,9.4,137500,High,Yes,0,1,3,No
+EMP-1015,HR,Training Coordinator,1,51200,Low,No,0,2,4,Yes
+EMP-1031,Sales,Business Development,5.8,63500,Medium,Yes,0,2,3,No
+EMP-1043,Sales,Account Manager,0.9,45500,Low,No,0,1,4,Yes
+EMP-1046,Finance,Financial Analyst,8.1,95000,High,Yes,0,1,3,No
+EMP-1047,Sales,Account Manager,0.3,43500,Low,No,0,3,3,No
+EMP-1051,Operations,Operations Analyst,1.6,62000,Medium,Yes,1,1,3,Yes
+EMP-1054,HR,Recruiter,5.8,58900,Medium,Yes,0,1,3,Yes
+EMP-1065,HR,Training Coordinator,1.7,60300,Medium,No,0,1,3,No
+EMP-1069,HR,HR Executive,7.5,89200,Medium,Yes,0,1,3,Yes
+EMP-1071,Data Analytics,BI Developer,4,76000,Medium,Yes,0,1,3,Yes
+EMP-1073,Data Analytics,Junior Data Analyst,1.7,66200,Medium,Yes,0,1,4,Yes
+EMP-1076,HR,Recruiter,0.1,54200,Low,No,0,4,3,Yes
+EMP-1080,Operations,Service Delivery,1.9,58100,Medium,Yes,0,1,4,No
+EMP-1088,Sales,Business Development,2.4,53900,Low,Yes,1,2,3,Yes
+EMP-1092,Finance,Payroll Specialist,1.7,76300,Medium,No,0,1,3,No
+EMP-1093,Data Analytics,Junior Data Analyst,1.6,75400,Medium,No,0,1,3,Yes
+EMP-1105,HR,HR Executive,0.4,56600,Medium,No,0,2,3,No
+EMP-1108,HR,HR Analyst,0.5,59300,Medium,Yes,0,3,3,Yes
+EMP-1124,HR,HR Analyst,1.4,55500,Medium,No,0,1,3,No
+EMP-1128,IT,Support Engineer,0.1,76800,Medium,Yes,0,1,4,No
+EMP-1135,HR,HR Executive,2.6,52200,Low,Yes,0,3,3,No
+EMP-1148,IT,Systems Analyst,1.4,99700,High,Yes,0,4,3,Yes
+EMP-1157,IT,Systems Analyst,0.3,65700,Medium,No,0,1,3,No
+EMP-1161,Sales,Sales Analyst,1.9,47700,Low,No,0,1,4,Yes
+EMP-1166,IT,Support Engineer,1.5,79900,Medium,No,0,2,3,Yes
+EMP-1181,Sales,Account Manager,1.6,62900,Medium,No,0,1,3,Yes
+EMP-1184,Operations,Operations Analyst,0.1,43500,Low,Yes,0,4,4,No
+EMP-1185,IT,Systems Analyst,2.3,105200,High,Yes,0,2,3,Yes
+EMP-1188,HR,HR Analyst,0,49700,Low,No,0,1,4,Yes
+EMP-1190,IT,Software Engineer,0.2,75000,Medium,No,0,2,3,No
+EMP-1192,Sales,Sales Executive,1.4,59100,Medium,No,0,2,3,No
+EMP-1197,Operations,Operations Analyst,1.4,44400,Low,No,0,3,3,No

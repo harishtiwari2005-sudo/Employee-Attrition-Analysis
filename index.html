@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Attrition Analysis | Harish Tiwari</title>
+  <meta name="description" content="Employee attrition analysis using SQL, Python (Pandas, NumPy, Matplotlib) and Excel: retention risk factors, correlations and high-risk cohorts.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Data Analytics Project &middot; 2025</p>
+      <h1>Employee Attrition Analysis</h1>
+      <p class="subtitle">Harish Tiwari &middot; SQL, Python (Pandas, NumPy, Matplotlib), Excel &middot; Interactive web preview</p>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <div class="wrap tabs-inner">
+      <button class="tab active" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="employees">Employee Drill-Through</button>
+      <button class="tab" data-tab="method">SQL / Python / Excel Code</button>
+    </div>
+  </nav>
+
+  <main class="wrap main">
+    <section id="dashboard" class="view active">
+      <div class="card slicers">
+        <h2>Slicers (Filters)</h2>
+        <div class="slicer-grid">
+          <label>Department
+            <select id="f-dept"><option value="ALL">All Departments</option></select>
+          </label>
+          <label>Salary Band
+            <select id="f-band"><option value="ALL">All Bands</option></select>
+          </label>
+          <label>Overtime
+            <select id="f-overtime"><option value="ALL">Both</option></select>
+          </label>
+          <label>Tenure Band
+            <select id="f-tenure"><option value="ALL">All Tenure</option></select>
+          </label>
+          <label>Risk Factors (minimum)
+            <select id="f-risk">
+              <option value="0" selected>Any (0+)</option>
+              <option value="2">2+</option>
+              <option value="3">3+ High Risk</option>
+              <option value="4">4+ Critical</option>
+            </select>
+          </label>
+        </div>
+        <div class="row-between">
+          <span id="filter-summary" class="muted"></span>
+          <button class="btn btn-ghost" id="reset-filters">Reset slicers</button>
+        </div>
+      </div>
+
+      <div class="kpis" id="kpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Attrition Rate by Department <span class="muted small">(click to drill through)</span></h2>
+          <div id="dept-chart" class="chart"></div>
+        </div>
+        <div class="card">
+          <h2>Attrition by Tenure Band</h2>
+          <div id="tenure-chart" class="chart"></div>
+          <p class="legend"><span class="swatch yes"></span> Attrited &nbsp; <span class="swatch no"></span> Retained</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Salary Band &times; Overtime Interaction</h2>
+          <div id="interaction-chart" class="chart"></div>
+          <p class="legend"><span class="swatch yes"></span> Overtime = Yes &nbsp; <span class="swatch no"></span> Overtime = No</p>
+        </div>
+        <div class="card">
+          <h2>Numeric Correlations with Attrition</h2>
+          <div id="corr-chart" class="chart"></div>
+          <p class="muted small">Pearson r computed from the full 1,200-row dataset (see <code>outputs/correlation_matrix.csv</code>).</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h2>Job Role Risk Ranking <span class="muted small">(click a row to drill through)</span></h2>
+          <button class="btn btn-ghost" id="export-summary">Export summary CSV</button>
+        </div>
+        <div id="role-table" class="table-wrap"></div>
+      </div>
+
+      <div class="card insight-card">
+        <h2>Key Retention Insights</h2>
+        <div id="insight"></div>
+      </div>
+    </section>
+
+    <section id="employees" class="view">
+      <div class="card">
+        <div class="row-between">
+          <h2>Employee Drill-Through: <span id="drill-title">All Employees</span></h2>
+          <button class="btn btn-ghost" id="export-employees">Export employees CSV</button>
+        </div>
+        <p class="muted" id="drill-summary"></p>
+        <div id="employee-table" class="table-wrap"></div>
+      </div>
+    </section>
+
+    <section id="method" class="view">
+      <div class="card">
+        <h2>Reproducible Analysis (same tools as resume)</h2>
+        <table>
+          <thead><tr><th class="l">Tool</th><th class="l">File</th><th class="l">What it does</th></tr></thead>
+          <tbody>
+            <tr><td class="l">SQL</td><td class="l"><code>sql/01_schema.sql</code>, <code>sql/02_analysis.sql</code></td><td class="l">Tables + 8 queries using JOINs, GROUP BY, CTEs and window functions (RANK, ROW_NUMBER, NTILE, LAG, SUM OVER)</td></tr>
+            <tr><td class="l">Python / Pandas / NumPy / Matplotlib</td><td class="l"><code>python/eda.py</code></td><td class="l">Merge, feature engineering, correlation matrix, summary CSVs and 5 Matplotlib charts in <code>outputs/</code></td></tr>
+            <tr><td class="l">Excel</td><td class="l"><code>excel/Employee_Attrition_Report.xlsx</code></td><td class="l">7 sheets with pivot-ready data, summary tables, high-risk cohort and conditional formatting</td></tr>
+            <tr><td class="l">Web preview</td><td class="l"><code>index.html</code>, <code>app.js</code></td><td class="l">Dependency-free interactive dashboard (this page)</td></tr>
+          </tbody>
+        </table>
+        <h3>Run locally</h3>
+        <ul>
+          <li><strong>Web dashboard:</strong> open <code>index.html</code> in any browser (works offline).</li>
+          <li><strong>Python EDA:</strong> <code>pip install pandas numpy matplotlib</code> then <code>python python/eda.py</code>.</li>
+          <li><strong>SQL:</strong> run <code>sql/01_schema.sql</code> then <code>sql/02_analysis.sql</code> in MySQL 8 or SQLite.</li>
+          <li><strong>Excel:</strong> open <code>excel/Employee_Attrition_Report.xlsx</code>; see <code>excel/README.md</code> for PivotTable steps.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">&copy; 2026 Harish Tiwari &middot; Employee Attrition Analysis (2025) &middot; SQL, Python, Excel</div>
+  </footer>
+
+  <script src="data/hr-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

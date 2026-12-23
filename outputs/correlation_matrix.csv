@@ -1,0 +1,9 @@
+Feature,Age,TenureYears,MonthlyIncome,Promotions,YearsSinceLastPromotion,JobSatisfaction,WorkLifeBalance,AttritionFlag
+Age,1.000,0.004,0.000,-0.025,0.035,0.010,-0.008,0.017
+TenureYears,0.004,1.000,0.675,0.554,0.692,-0.022,-0.041,-0.082
+MonthlyIncome,0.000,0.675,1.000,0.501,0.355,-0.030,0.002,-0.098
+Promotions,-0.025,0.554,0.501,1.000,-0.195,-0.027,-0.050,-0.160
+YearsSinceLastPromotion,0.035,0.692,0.355,-0.195,1.000,0.007,-0.006,0.043
+JobSatisfaction,0.010,-0.022,-0.030,-0.027,0.007,1.000,0.031,-0.073
+WorkLifeBalance,-0.008,-0.041,0.002,-0.050,-0.006,0.031,1.000,-0.052
+AttritionFlag,0.017,-0.082,-0.098,-0.160,0.043,-0.073,-0.052,1.000
